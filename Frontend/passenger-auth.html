@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passenger Authentication</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-center">
+        <div class="main-card auth-choice-card">
+            <h1 class="section-heading center-text">Passenger Portal</h1>
+            <p class="sub-text center-text">Choose one option</p>
+
+            <div class="choice-buttons">
+                <button class="big-btn" id="showRegisterBtn">Register</button>
+                <button class="big-btn admin-btn" id="showLoginBtn">Login</button>
+            </div>
+
+            <div id="registerSection" class="auth-box hidden-box">
+                <h2 class="section-heading">Passenger Register</h2>
+
+                <label for="registerName">Name</label>
+                <input type="text" id="registerName" placeholder="Enter full name">
+
+                <label for="registerPhone">Phone</label>
+                <input type="text" id="registerPhone" placeholder="Enter phone number">
+
+                <label for="registerEmail">Email</label>
+                <input type="email" id="registerEmail" placeholder="Enter email">
+
+                <label for="registerPassword">Password</label>
+                <input type="password" id="registerPassword" placeholder="Enter password">
+
+                <button class="full-btn" id="registerBtn">Register</button>
+                <button class="back-btn" id="closeRegisterBtn">Close</button>
+
+                <p id="registerMessage" class="message-text"></p>
+            </div>
+
+            <div id="loginSection" class="auth-box hidden-box">
+                <h2 class="section-heading">Passenger Login</h2>
+
+                <label for="loginEmail">Email</label>
+                <input type="email" id="loginEmail" placeholder="Enter email">
+
+                <label for="loginPassword">Password</label>
+                <input type="password" id="loginPassword" placeholder="Enter password">
+
+                <button class="full-btn" id="loginBtn">Login</button>
+                <button class="back-btn" id="closeLoginBtn">Close</button>
+
+                <p id="loginMessage" class="message-text"></p>
+            </div>
+
+            <button class="back-btn main-back-btn" id="passengerBackBtn">Back to Welcome Page</button>
+        </div>
+    </div>
+
+    <script src="passenger-auth.js"></script>
+</body>
+</html>

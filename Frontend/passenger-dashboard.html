@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passenger Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="top-bar">
+            <h1 class="title">🚗 Smart Parking Management System</h1>
+            <button class="logout-btn" id="passengerLogoutBtn">Logout</button>
+        </div>
+
+        <div class="stats">
+            <div class="card">
+                <h3>TOTAL SLOTS</h3>
+                <p id="totalSlots">0</p>
+            </div>
+
+            <div class="card">
+                <h3>AVAILABLE SLOTS</h3>
+                <p id="availableSlots">0</p>
+            </div>
+
+            <div class="card">
+                <h3>BOOKED SLOTS</h3>
+                <p id="bookedSlots">0</p>
+            </div>
+        </div>
+
+        <div class="form-section">
+            <h2 class="section-title">🗓️ Book a Parking Slot</h2>
+            <p class="info-text">Booking amount: ₹50</p>
+
+            <form id="bookingForm">
+                <label for="slotSelect">Select Slot:</label>
+                <select id="slotSelect" required></select>
+
+                <label for="passengerName">Your Name:</label>
+                <input type="text" id="passengerName" placeholder="Enter your name" required>
+
+                <label for="passengerEmail">Your Email:</label>
+                <input type="email" id="passengerEmail" placeholder="Enter your email" readonly required>
+
+                <label for="vehicleNumber">Vehicle Number:</label>
+                <input type="text" id="vehicleNumber" placeholder="Enter vehicle number" required>
+
+                <label for="entryTime">Entry Time:</label>
+                <input type="datetime-local" id="entryTime" required>
+
+                <button type="submit" class="full-btn">💰 Pay ₹50 & Book Slot</button>
+            </form>
+
+            <p id="bookingMessage" class="message-text"></p>
+        </div>
+
+        <div class="slots-section">
+            <h2 class="section-title">🅿️ Parking Slots</h2>
+            <div id="slotsContainer" class="slots-grid"></div>
+        </div>
+
+        <div class="booking-status-section">
+            <h2 class="section-title">📋 Your Active Booking</h2>
+            <div id="myBookingCard" class="history-box">No active booking found</div>
+            <p id="exitMessage" class="message-text"></p>
+        </div>
+    </div>
+
+    <script src="passenger-dashboard.js"></script>
+</body>
+</html>

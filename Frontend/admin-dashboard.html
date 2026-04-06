@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="top-bar">
+            <h1 class="title">🛠️ Admin Dashboard</h1>
+            <button class="logout-btn" id="adminLogoutBtn">Logout</button>
+        </div>
+
+        <div class="stats">
+            <div class="card">
+                <h3>TOTAL SLOTS</h3>
+                <p id="adminTotalSlots">0</p>
+            </div>
+
+            <div class="card">
+                <h3>AVAILABLE SLOTS</h3>
+                <p id="adminAvailableSlots">0</p>
+            </div>
+
+            <div class="card">
+                <h3>BOOKED SLOTS</h3>
+                <p id="adminBookedSlots">0</p>
+            </div>
+        </div>
+
+        <div class="admin-status-box">
+            <h2 class="section-title">Parking Status</h2>
+            <p id="parkingStatusText">Checking...</p>
+        </div>
+
+        <div class="slots-section">
+            <h2 class="section-title">Current Active Bookings</h2>
+            <div id="bookingsTableContainer" class="history-box">Loading bookings...</div>
+        </div>
+
+        <div class="slots-section">
+            <h2 class="section-title">Passenger Visit / Exit History</h2>
+            <div id="historyTableContainer" class="history-box">Loading history...</div>
+        </div>
+    </div>
+
+    <script src="admin-dashboard.js"></script>
+</body>
+</html>
